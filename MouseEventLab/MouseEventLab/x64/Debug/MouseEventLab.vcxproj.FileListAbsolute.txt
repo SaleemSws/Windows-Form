@@ -1,0 +1,3 @@
+C:\Users\Asud\source\repos\MouseEventLab\MouseEventLab\x64\Debug\MouseEventLab.vcxproj.AssemblyReference.cache
+C:\Users\Asud\source\repos\MouseEventLab\MouseEventLab\x64\Debug\MouseEventLab.MyForm.resources
+C:\Users\Asud\source\repos\MouseEventLab\MouseEventLab\x64\Debug\MouseEventLab.vcxproj.GenerateResource.cache

@@ -1,0 +1,4 @@
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\x64\Debug\MyFormApp.vcxproj.AssemblyReference.cache
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\x64\Debug\MyFormApp.MyForm.resources
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\x64\Debug\MyFormApp.vcxproj.GenerateResource.cache
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\x64\Debug\MyFormApp.CameraForm4.resources

@@ -1,0 +1,55 @@
+﻿  Main.cpp
+  MyForm.cpp
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,101): error C2039: 'toolStripContainer1_ContentPanel_MouseEnter': is not a member of 'MyFormApp::MyForm'
+  (compiling source file 'Main.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(21,19):
+      see declaration of 'MyFormApp::MyForm'
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,101): error C2065: 'toolStripContainer1_ContentPanel_MouseEnter': undeclared identifier
+  (compiling source file 'Main.cpp')
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,85): error C3924: error in argument #2 of delegate constructor call 'System::EventHandler':
+  (compiling source file 'Main.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,85):
+      pointer to member function expected
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,83): error C2039: 'pixelColorLabel_MouseLeave': is not a member of 'MyFormApp::MyForm'
+  (compiling source file 'Main.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(21,19):
+      see declaration of 'MyFormApp::MyForm'
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,83): error C2065: 'pixelColorLabel_MouseLeave': undeclared identifier
+  (compiling source file 'Main.cpp')
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,67): error C3924: error in argument #2 of delegate constructor call 'System::EventHandler':
+  (compiling source file 'Main.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,67):
+      pointer to member function expected
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,101): error C2039: 'toolStripContainer1_ContentPanel_MouseEnter': is not a member of 'MyFormApp::MyForm'
+  (compiling source file 'MyForm.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(21,19):
+      see declaration of 'MyFormApp::MyForm'
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,101): error C2065: 'toolStripContainer1_ContentPanel_MouseEnter': undeclared identifier
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,85): error C3924: error in argument #2 of delegate constructor call 'System::EventHandler':
+  (compiling source file 'MyForm.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(166,85):
+      pointer to member function expected
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,83): error C2039: 'pixelColorLabel_MouseLeave': is not a member of 'MyFormApp::MyForm'
+  (compiling source file 'MyForm.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(21,19):
+      see declaration of 'MyFormApp::MyForm'
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,83): error C2065: 'pixelColorLabel_MouseLeave': undeclared identifier
+  (compiling source file 'MyForm.cpp')
+  
+C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,67): error C3924: error in argument #2 of delegate constructor call 'System::EventHandler':
+  (compiling source file 'MyForm.cpp')
+      C:\Users\Asud\source\repos\MyFormApp\MyFormApp\MyForm.h(409,67):
+      pointer to member function expected
+  
+  Generating Code...
